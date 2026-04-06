@@ -1,0 +1,656 @@
+BioSample   , Assembly       , Strain           , Location, Source         , ampicillin , streptomycin, gentamicin , tetracycline, sulfisoxazole
+SAMN10221511, GCA_012076485.1, CVM N17EC1142    , USA:SC  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221111, GCA_012076045.1, CVM N17EC0312    , USA:OR  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN10221113, GCA_003902215.1, CVM N17EC0316    , USA:OR  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN10221114, GCA_004278455.1, CVM N17EC0318    , USA:OR  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN10221211, GCA_012075825.1, CVM N17EC0511    , USA:TN  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN10221210, GCA_012075845.1, CVM N17EC0510    , USA:TN  , Chicken Breasts, resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN10221214, GCA_012075735.1, CVM N17EC0516    , USA:TN  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10221373, GCA_012075345.1, CVM N17EC0862    , USA:SD  , Chicken Breasts, susceptible, susceptible , resistant  , susceptible , susceptible
+SAMN10221372, GCA_012075525.1, CVM N17EC0860    , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221637, GCA_012075565.1, CVM N17EC1386    , USA:KS  , Pork Chops     , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN10221632, GCA_012074605.1, CVM N17EC1376    , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10220991, GCA_012074305.1, CVM N17EC0068    , USA:GA  , Pork Chops     , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN10220992, GCA_012075145.1, CVM N17EC0070    , USA:GA  , Pork Chops     , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10221175, GCA_012075085.1, CVM N17EC0440    , USA:SD  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , resistant
+SAMN10221174, GCA_012075005.1, CVM N17EC0438    , USA:SD  , Pork Chops     , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN10221173, GCA_012074905.1, CVM N17EC0436    , USA:SD  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN10221172, GCA_012075105.1, CVM N17EC0434    , USA:SD  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN10221171, GCA_004278035.1, CVM N17EC0432    , USA:SD  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221177, GCA_012074785.1, CVM N17EC0444    , USA:SD  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN10221385, GCA_003920875.1, CVM N17EC0886    , USA:SD  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN10221545, GCA_012074705.1, CVM N17EC1208    , USA:CO  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221386, GCA_012074685.1, CVM N17EC0888    , USA:SD  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN10221607, GCA_004280575.1, CVM N17EC1334    , USA:SC  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221257, GCA_004277195.1, CVM N17EC0620    , USA:CO  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10221521, GCA_012073565.1, CVM N17EC1160    , USA:TX  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN10221271, GCA_012073545.1, CVM N17EC0652    , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221488, GCA_012073285.1, CVM N17EC1094    , USA:OR  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN10221505, GCA_012072705.1, CVM N17EC1130    , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221506, GCA_012073085.1, CVM N17EC1131    , USA:SC  , Pork Chops     , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN10221237, GCA_012073005.1, CVM N17EC0578    , USA:TX  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN10221102, GCA_004276875.1, CVM N17EC0294    , USA:OR  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221220, GCA_004276835.1, CVM N17EC0534    , USA:TX  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221344, GCA_012072685.1, CVM N17EC0798    , USA:OR  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN10221055, GCA_003920835.1, CVM N17EC0198    , USA:IA  , Chicken Breasts, susceptible, resistant   , resistant  , susceptible , resistant
+SAMN10221051, GCA_012073165.1, CVM N17EC0190    , USA:IA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221427, GCA_012072225.1, CVM N17EC0972    , USA:GA  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221421, GCA_003920955.1, CVM N17EC0960    , USA:GA  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN10221570, GCA_012072805.1, CVM N17EC1258    , USA:IA  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10221642, GCA_012072605.1, CVM N17EC1396    , USA:MD  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN10221643, GCA_012072445.1, CVM N17EC1398    , USA:MD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221184, GCA_012071345.1, CVM N17EC0458    , USA:SD  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN10221298, GCA_012071205.1, CVM N17EC0705    , USA:IA  , Chicken Breasts, resistant  , resistant   , resistant  , resistant   , resistant
+SAMN10221133, GCA_012071185.1, CVM N17EC0356    , USA:PA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221231, GCA_004281715.1, CVM N17EC0560    , USA:TX  , Chicken Breasts, susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN10221331, GCA_003782685.1, CVM N17EC0772    , USA:MD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221337, GCA_003784265.1, CVM N17EC0784    , USA:MD  , Pork Chops     , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN10221152, GCA_003784085.1, CVM N17EC0394    , USA:SC  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221103, GCA_003792375.1, CVM N17EC0296    , USA:OR  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221434, GCA_003784325.1, CVM N17EC0986    , USA:IA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221578, GCA_003793835.1, CVM N17EC1274    , USA:KS  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10221106, GCA_003791425.1, CVM N17EC0303    , USA:OR  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221654, GCA_003793635.1, CVM N17EC1420    , USA:PA  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN10221317, GCA_003793955.1, CVM N17EC0744    , USA:KS  , Chicken Breasts, susceptible, resistant   , resistant  , susceptible , resistant
+SAMN10221309, GCA_003794195.1, CVM N17EC0727    , USA:IA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221191, GCA_003782955.1, CVM N17EC0472    , USA:SD  , Pork Chops     , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10221295, GCA_003782885.1, CVM N17EC0700    , USA:IA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221477, GCA_003791985.1, CVM N17EC1072    , USA:TN  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221027, GCA_003782285.1, CVM N17EC0140    , USA:IA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221026, GCA_003794375.1, CVM N17EC0138    , USA:IA  , Pork Chops     , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN10221025, GCA_003773585.1, CVM N17EC0136    , USA:IA  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN10221024, GCA_003783165.1, CVM N17EC0134    , USA:IA  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN10221086, GCA_003794415.1, CVM N17EC0262    , USA:MD  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN10221203, GCA_003794395.1, CVM N17EC0496    , USA:TN  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN10221199, GCA_003783005.1, CVM N17EC0488    , USA:TN  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221497, GCA_003791945.1, CVM N17EC1116    , USA:PA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221666, GCA_003794515.1, CVM N17EC1444    , USA:TX  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN10221450, GCA_003791625.1, CVM N17EC1018    , USA:KS  , Pork Chops     , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN10221457, GCA_003794295.1, CVM N17EC1032    , USA:MD  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221622, GCA_003794755.1, CVM N17EC1356    , USA:SD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10220985, GCA_015334185.1, CVM N17EC0056    , USA:GA  , Pork Chops     , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN10220984, GCA_003794915.1, CVM N17EC0054    , USA:GA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221119, GCA_003773045.1, CVM N17EC0328    , USA:OR  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN10221120, GCA_003782525.1, CVM N17EC0331    , USA:OR  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221124, GCA_003794855.1, CVM N17EC0338    , USA:OR  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN10221160, GCA_003784195.1, CVM N17EC0410    , USA:SD  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10221163, GCA_003782485.1, CVM N17EC0416    , USA:SD  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221322, GCA_003784505.1, CVM N17EC0754    , USA:KS  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221138, GCA_003774285.1, CVM N17EC0366    , USA:PA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221143, GCA_003774205.1, CVM N17EC0376    , USA:PA  , Ground Beef    , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN10221254, GCA_003774225.1, CVM N17EC0614    , USA:CO  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221077, GCA_003783985.1, CVM N17EC0244    , USA:KS  , Pork Chops     , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN10221486, GCA_003774865.1, CVM N17EC1090    , USA:OR  , Chicken Breasts, resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN10221278, GCA_003774885.1, CVM N17EC0666    , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221158, GCA_003774165.1, CVM N17EC0406    , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221512, GCA_003774845.1, CVM N17EC1143    , USA:SC  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221395, GCA_003775145.1, CVM N17EC0906    , USA:TN  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221392, GCA_012070985.1, CVM N17EC0900    , USA:TN  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10221010, GCA_003775085.1, CVM N17EC0106    , USA:IA  , Chicken Breasts, susceptible, resistant   , resistant  , susceptible , resistant
+SAMN10221013, GCA_003773525.1, CVM N17EC0112    , USA:IA  , Chicken Breasts, susceptible, susceptible , resistant  , susceptible , susceptible
+SAMN10221096, GCA_003793035.1, CVM N17EC0282    , USA:OR  , Chicken Breasts, susceptible, resistant   , resistant  , susceptible , resistant
+SAMN10221461, GCA_003791925.1, CVM N17EC1040    , USA:SD  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN10221460, GCA_003775345.1, CVM N17EC1038    , USA:SD  , Ground Beef    , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN10221443, GCA_003784335.1, CVM N17EC1004    , USA:KS  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10220965, GCA_003791205.1, CVM N17EC0016    , USA:GA  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10220966, GCA_003773445.1, CVM N17EC0018    , USA:GA  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN10221410, GCA_003774965.1, CVM N17EC0938    , USA:TX  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN10220968, GCA_003779885.1, CVM N17EC0022    , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10220969, GCA_003770325.1, CVM N17EC0024    , USA:GA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN10220976, GCA_003780065.1, CVM N17EC0038    , USA:GA  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN10221129, GCA_003779545.1, CVM N17EC0348    , USA:PA  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN11372903, GCA_012359975.1, CVM N18EC160     , USA:OR  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11372846, GCA_012359835.1, CVM N18EC042     , USA:OR  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11372952, GCA_012359755.1, CVM N18EC0282    , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN11372922, GCA_012375615.1, CVM N18EC196     , USA:MD  , Pork Chop      , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN11372904, GCA_012375575.1, CVM N18EC162     , USA:OR  , Chicken Breasts, resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN11372905, GCA_012375455.1, CVM N18EC164     , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN11372909, GCA_012375415.1, CVM N18EC170     , USA:CA  , Chicken Breasts, resistant  , susceptible , resistant  , resistant   , susceptible
+SAMN11372902, GCA_012375335.1, CVM N18EC158     , USA:IA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN11372943, GCA_012375355.1, CVM N18EC0260    , USA:CO  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN11372946, GCA_012375295.1, CVM N18EC0266    , USA:CO  , ground turkey  , resistant  , susceptible , resistant  , resistant   , susceptible
+SAMN11372949, GCA_012375235.1, CVM N18EC0274    , USA:GA  , Chicken Breasts, susceptible, resistant   , resistant  , susceptible , resistant
+SAMN11372898, GCA_012380525.1, CVM N18EC150     , USA:IA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN11372897, GCA_012380455.1, CVM N18EC148     , USA:TX  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11372931, GCA_012375155.1, CVM N18EC216     , USA:TN  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11372932, GCA_012374735.1, CVM N18EC218     , USA:TX  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN11372893, GCA_012375075.1, CVM N18EC142     , USA:TX  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN11372891, GCA_012375015.1, CVM N18EC134     , USA:SD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN11372890, GCA_012375055.1, CVM N18EC132     , USA:SD  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN11372879, GCA_015330245.1, CVM N18EC116     , USA:NC  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN11372870, GCA_012374995.1, CVM N18EC096     , USA:GA  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN11372888, GCA_012374815.1, CVM N18EC128     , USA:SC  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11372887, GCA_012374795.1, CVM N18EC126     , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN11372880, GCA_012337755.1, CVM N18EC117     , USA:NC  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11372881, GCA_012337515.1, CVM N18EC118     , USA:NC  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN11372928, GCA_012337535.1, CVM N18EC208     , USA:TN  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11372929, GCA_012337775.1, CVM N18EC210     , USA:TN  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11372836, GCA_012337675.1, CVM N18EC018     , USA:IA  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN11372834, GCA_012337695.1, CVM N18EC014     , USA:IA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN11372839, GCA_012348135.1, CVM N18EC028     , USA:SC  , Pork Chop      , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN11372858, GCA_012337545.1, CVM N18EC072     , USA:CA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN11372851, GCA_012351245.1, CVM N18EC054     , USA:TN  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN11372856, GCA_012348055.1, CVM N18EC066     , USA:TX  , Pork Chop      , susceptible, resistant   , susceptible, susceptible , susceptible
+SAMN11372854, GCA_012348035.1, CVM N18EC062     , USA:TX  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN11372864, GCA_012347975.1, CVM N18EC085     , USA:CO  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN11372865, GCA_012351165.1, CVM N18EC086     , USA:CO  , Pork Chop      , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN11372860, GCA_012347915.1, CVM N18EC076     , USA:CA  , Pork Chop      , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN11372862, GCA_012347875.1, CVM N18EC080     , USA:CO  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN11372918, GCA_012347655.1, CVM N18EC188     , USA:GA  , Pork Chop      , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN11372960, GCA_012347695.1, CVM N18EC0302    , USA:SD  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN11372912, GCA_012347615.1, CVM N18EC176     , USA:CA  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN11372915, GCA_012350805.1, CVM N18EC182     , USA:GA  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN11854358, GCA_012383375.1, 19OR03GT03-EC    , USA:OR  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN11854364, GCA_012377995.1, 19OR02PC07-EC    , USA:OR  , PORK CHOPS     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN11854361, GCA_012383255.1, 19OR03GT09-EC    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN11854357, GCA_012383135.1, 19OR02GT09-EC    , USA:OR  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN11854356, GCA_012383015.1, 19OR01GB05-EC    , USA:OR  , GROUND BEEF    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11854355, GCA_012383125.1, 19OR03GT06-EC    , USA:OR  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11960651, GCA_012292965.1, 19MD05GT06-EC    , USA:MD  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN11982667, GCA_012292355.1, 19OR03CB06-EC    , USA:OR  , Chicken breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN11982668, GCA_012292345.1, 19OR03GT12-EC    , USA:OR  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12035816, GCA_012290225.1, 19MD05GT11-EC    , USA:MD  , ground turkey  , resistant  , resistant   , resistant  , susceptible , resistant
+SAMN12091262, GCA_012288685.1, 19OR05GT09-EC    , USA:OR  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12091249, GCA_012289905.1, 19OR04PC04-EC    , USA:OR  , Pork chops     , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12091257, GCA_012288825.1, 19OR05GT12-EC    , USA:OR  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12091260, GCA_012289385.1, 19OR04GT12-EC    , USA:OR  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12273918, GCA_012312385.1, 19SC06GT5-EC1    , USA:SC  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12273919, GCA_012318765.1, 19SC06PC10-EC    , USA:SC  , Pork chops     , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12307939, GCA_012318505.1, 19OR06PC04-EC    , USA:OR  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359563, GCA_012307545.1, CVM N18EC1292    , USA:OR  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359606, GCA_012307525.1, CVM N18EC1382    , USA:MD  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12359560, GCA_012307315.1, CVM N18EC1286    , USA:OR  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12359584, GCA_012309225.1, CVM N18EC1338    , USA:PA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359575, GCA_012310165.1, CVM N18EC1320    , USA:NC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359578, GCA_012313245.1, CVM N18EC1326    , USA:TN  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359580, GCA_012313705.1, CVM N18EC1330    , USA:PA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359582, GCA_012310145.1, CVM N18EC1333    , USA:PA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359603, GCA_012310095.1, CVM N18EC1376    , USA:MD  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359601, GCA_012310315.1, CVM N18EC1372    , USA:SD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359602, GCA_012315385.1, CVM N18EC1374    , USA:SD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359609, GCA_012315365.1, CVM N18EC1388    , USA:CO  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12359565, GCA_012314945.1, CVM N18EC1296    , USA:SC  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359567, GCA_012314965.1, CVM N18EC1300    , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359569, GCA_012314825.1, CVM N18EC1304    , USA:SC  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359571, GCA_012315425.1, CVM N18EC1308    , USA:SC  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12359546, GCA_012314985.1, CVM N18EC1258    , USA:KS  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359550, GCA_012316665.1, CVM N18EC1266    , USA:KS  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359585, GCA_012316615.1, CVM N18EC1340    , USA:PA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359612, GCA_012314805.1, CVM N18EC1394    , USA:CO  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12571685, GCA_012996325.1, 19SC07PC08       , USA:SC  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12571692, GCA_012996185.1, 19SC07GT20       , USA:SC  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12571690, GCA_012996305.1, 19SC07GT15       , USA:SC  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359977, GCA_012995505.1, CVM N18EC1114    , USA:SC  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359729, GCA_012995345.1, CVM N18EC0564    , USA:GA  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359725, GCA_012995865.1, CVM N18EC0554    , USA:TX  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359984, GCA_012995825.1, CVM N18EC1130    , USA:CO  , ground turkey  , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359987, GCA_012995765.1, CVM N18EC1138    , USA:SD  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359988, GCA_012995805.1, CVM N18EC1140    , USA:SD  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359990, GCA_012995705.1, CVM N18EC1146    , USA:NC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359886, GCA_012995685.1, CVM N18EC0902    , USA:KS  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359887, GCA_012995265.1, CVM N18EC0904    , USA:PA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359964, GCA_012995325.1, CVM N18EC1084    , USA:OR  , Chicken Breasts, resistant  , resistant   , susceptible, susceptible , susceptible
+SAMN12359826, GCA_012995225.1, CVM N18EC0780    , USA:CA  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359827, GCA_012995185.1, CVM N18EC0782    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12359824, GCA_012995165.1, CVM N18EC0776    , USA:SD  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359825, GCA_012995145.1, CVM N18EC0778    , USA:CA  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359801, GCA_012994985.1, CVM N18EC0724    , USA:CO  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359798, GCA_012995625.1, CVM N18EC0718    , USA:CO  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12359642, GCA_012995885.1, CVM N18EC0350    , USA:OR  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359640, GCA_012994945.1, CVM N18EC0344    , USA:OR  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359641, GCA_012995045.1, CVM N18EC0349    , USA:OR  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12360024, GCA_012994825.1, CVM N18EC1218    , USA:TX  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359774, GCA_012994485.1, CVM N18EC0667    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359775, GCA_012994425.1, CVM N18EC0668    , USA:CA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359777, GCA_012994405.1, CVM N18EC0674    , USA:MD  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12359998, GCA_012994285.1, CVM N18EC1164    , USA:TN  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359883, GCA_012994225.1, CVM N18EC0896    , USA:KS  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359882, GCA_012994165.1, CVM N18EC0894    , USA:KS  , ground turkey  , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359881, GCA_012994145.1, CVM N18EC0892    , USA:KS  , ground turkey  , resistant  , resistant   , susceptible, susceptible , resistant
+SAMN12359819, GCA_012994045.1, CVM N18EC0766    , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359818, GCA_012994025.1, CVM N18EC0764    , USA:SC  , ground turkey  , susceptible, susceptible , susceptible, susceptible , resistant
+SAMN12359820, GCA_012993985.1, CVM N18EC0768    , USA:SD  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12359804, GCA_012993425.1, CVM N18EC0734    , USA:KS  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359813, GCA_012993785.1, CVM N18EC0754    , USA:TX  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359668, GCA_012993645.1, CVM N18EC0404    , USA:TX  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12359654, GCA_012993545.1, CVM N18EC0376    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359662, GCA_012993405.1, CVM N18EC0392    , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359903, GCA_012993385.1, CVM N18EC0940    , USA:IA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359899, GCA_012994725.1, CVM N18EC0932    , USA:IA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12359900, GCA_012994785.1, CVM N18EC0934    , USA:IA  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12359895, GCA_012993485.1, CVM N18EC0922    , USA:TN  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359922, GCA_012993065.1, CVM N18EC0984    , USA:NC  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12360025, GCA_012991965.1, CVM N18EC1220    , USA:TX  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359788, GCA_012993105.1, CVM N18EC0698    , USA:IA  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12360007, GCA_012992885.1, CVM N18EC1183    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, susceptible , resistant
+SAMN12359865, GCA_012992785.1, CVM N18EC0860    , USA:NC  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12359869, GCA_012992645.1, CVM N18EC0868    , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359878, GCA_012992565.1, CVM N18EC0886    , USA:KS  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359877, GCA_012992625.1, CVM N18EC0884    , USA:KS  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359688, GCA_012992425.1, CVM N18EC0452    , USA:KS  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359691, GCA_012992265.1, CVM N18EC0458    , USA:SC  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359711, GCA_012992165.1, CVM N18EC0522    , USA:NC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359709, GCA_012992145.1, CVM N18EC0516    , USA:NC  , ground turkey  , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12359708, GCA_012992085.1, CVM N18EC0514    , USA:NC  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12359705, GCA_012992065.1, CVM N18EC0508    , USA:TN  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359932, GCA_012991985.1, CVM N18EC1004    , USA:SD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359927, GCA_012991945.1, CVM N18EC0994    , USA:PA  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12359926, GCA_012991925.1, CVM N18EC0992    , USA:PA  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359931, GCA_012991885.1, CVM N18EC1002    , USA:SD  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12359771, GCA_012991625.1, CVM N18EC0662    , USA:CA  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12359770, GCA_012991525.1, CVM N18EC0660    , USA:IA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12360023, GCA_012991535.1, CVM N18EC1216    , USA:TX  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359620, GCA_012991395.1, CVM N18EC0228    , USA:TN  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359615, GCA_012991365.1, CVM N18EC0136    , USA:TX  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359617, GCA_012991385.1, CVM N18EC0206    , USA:MD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359622, GCA_012991345.1, CVM N18EC0240    , USA:PA  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359910, GCA_012991265.1, CVM N18EC0956    , USA:CO  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359756, GCA_012990985.1, CVM N18EC0630    , USA:TN  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359757, GCA_015327285.1, CVM N18EC0634    , USA:SD  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359760, GCA_012990885.1, CVM N18EC0640    , USA:PA  , Chicken Breasts, resistant  , resistant   , resistant  , susceptible , resistant
+SAMN12359761, GCA_012990905.1, CVM N18EC0642    , USA:PA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN12359759, GCA_012990745.1, CVM N18EC0638    , USA:SD  , Pork Chop      , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12360033, GCA_012990825.1, CVM N18EC1236    , USA:CA  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359855, GCA_012990785.1, CVM N18EC0841    , USA:TX  , ground turkey  , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12359861, GCA_012990685.1, CVM N18EC0852    , USA:MD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359860, GCA_012990585.1, CVM N18EC0850    , USA:MD  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN12359678, GCA_012990285.1, CVM N18EC0428    , USA:PA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359695, GCA_012990485.1, CVM N18EC0486    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12359698, GCA_012990405.1, CVM N18EC0494    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12359700, GCA_012990335.1, CVM N18EC0498    , USA:SC  , ground turkey  , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12359936, GCA_012990245.1, CVM N18EC1010    , USA:PA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359937, GCA_012990265.1, CVM N18EC1012    , USA:PA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359934, GCA_012990205.1, CVM N18EC1008    , USA:PA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359935, GCA_012990145.1, CVM N18EC1009    , USA:PA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359628, GCA_012990165.1, CVM N18EC0312    , USA:NC  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359949, GCA_012990065.1, CVM N18EC1048    , USA:TX  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12359951, GCA_012990025.1, CVM N18EC1054    , USA:IA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359930, GCA_012989885.1, CVM N18EC1000    , USA:SD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359928, GCA_012989645.1, CVM N18EC0996    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12359996, GCA_012989515.1, CVM N18EC1160    , USA:TN  , Pork Chop      , susceptible, resistant   , susceptible, susceptible , susceptible
+SAMN12359997, GCA_012989625.1, CVM N18EC1162    , USA:TN  , Chicken Breasts, resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12360002, GCA_012989605.1, CVM N18EC1172    , USA:PA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12359876, GCA_012989585.1, CVM N18EC0882    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359795, GCA_012989505.1, CVM N18EC0712    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359843, GCA_012989485.1, CVM N18EC0814    , USA:OR  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359634, GCA_012989445.1, CVM N18EC0328    , USA:OR  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12359635, GCA_012989455.1, CVM N18EC0330    , USA:IA  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359752, GCA_012989245.1, CVM N18EC0620    , USA:SC  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359967, GCA_012989105.1, CVM N18EC1090    , USA:OR  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359739, GCA_012988985.1, CVM N18EC0592    , USA:TX  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359740, GCA_012989045.1, CVM N18EC0594    , USA:TX  , Chicken Breasts, resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359734, GCA_012988945.1, CVM N18EC0574    , USA:GA  , ground turkey  , resistant  , susceptible , resistant  , resistant   , resistant
+SAMN12359735, GCA_012989905.1, CVM N18EC0576    , USA:GA  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359961, GCA_012989665.1, CVM N18EC1076    , USA:MD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12359837, GCA_012989685.1, CVM N18EC0803    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12359835, GCA_012988785.1, CVM N18EC0798    , USA:GA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359653, GCA_012988645.1, CVM N18EC0374    , USA:KS  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12359626, GCA_012988925.1, CVM N18EC0300    , USA:SD  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN12359633, GCA_012988625.1, CVM N18EC0326    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359962, GCA_012988585.1, CVM N18EC1080    , USA:NC  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12359720, GCA_012988445.1, CVM N18EC0544    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12359719, GCA_012988525.1, CVM N18EC0542    , USA:CA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359716, GCA_012988425.1, CVM N18EC0536    , USA:CO  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12359733, GCA_012987905.1, CVM N18EC0572    , USA:GA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359726, GCA_012987925.1, CVM N18EC0556    , USA:TX  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12359986, GCA_012987845.1, CVM N18EC1136    , USA:SD  , ground turkey  , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12359828, GCA_012987725.1, CVM N18EC0784    , USA:CA  , ground turkey  , resistant  , resistant   , resistant  , susceptible , resistant
+SAMN12359643, GCA_012987765.1, CVM N18EC0354    , USA:TN  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12360029, GCA_012987785.1, CVM N18EC1228    , USA:TX  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12359660, GCA_012987585.1, CVM N18EC0388    , USA:GA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12359616, GCA_012987505.1, CVM N18EC0140    , USA:TX  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359854, GCA_012987485.1, CVM N18EC0840    , USA:TX  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12359741, GCA_012987445.1, CVM N18EC0598    , USA:TX  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12359960, GCA_012987385.1, CVM N18EC1072    , USA:MD  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12359714, GCA_012987345.1, CVM N18EC0532    , USA:CO  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12587177, GCA_012006905.1, CVM N18EC1242    , USA:CA  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12587159, GCA_012006525.1, CVM N18EC0244    , USA:SC  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12587152, GCA_012007745.1, CVM N18EC0022    , USA:SC  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12587151, GCA_012007685.1, CVM N18EC0020    , USA:SC  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12587154, GCA_012007725.1, CVM N18EC0058    , USA:TX  , Chicken breasts, susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12587166, GCA_012007645.1, CVM N18EC0346    , USA:OR  , ground turkey  , resistant  , resistant   , resistant  , susceptible , susceptible
+SAMN12587161, GCA_012007545.1, CVM N18EC0256    , USA:CO  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN12609912, GCA_012442265.1, 19SC08PC02       , USA:SC  , PORK CHOP      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12587178, GCA_014345885.1, CVM N18EC1301    , USA:SC  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12647585, GCA_012412665.1, 19MD07GT01-EC    , USA:MD  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12647584, GCA_012412225.1, 19MD07GT06-EC    , USA:MD  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12702868, GCA_012455265.1, 19OR07GT03-EC    , USA:OR  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12702870, GCA_012412245.1, 19OR07GT09-EC    , USA:OR  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12702888, GCA_012400345.1, PNUSAE033000     , USA:OR  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12684084, GCA_012626025.1, 19MD07GT16-EC    , USA:MD  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN12767324, GCA_012403205.1, PNUSAE033703     , USA:SC  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12797067, GCA_012432615.1, 19MD08PC10-EC    , USA:MD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12797190, GCA_012410285.1, 19MD08GT01-EC    , USA:MD  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12797191, GCA_012453305.1, 19MD08GT11-EC    , USA:MD  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12822657, GCA_012452025.1, 19SD07PC06-EC    , USA:SD  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12846495, GCA_012451865.1, 19IA08PC04-EC    , USA:IA  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12850897, GCA_012625785.1, 19IA08PC10-EC    , USA:IA  , pork chop      , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12912144, GCA_012625505.1, 19GA06GB05       , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12912154, GCA_012625405.1, 19GA06GT10       , USA:GA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12912160, GCA_012450685.1, 19GA08PC02       , USA:GA  , Pork Chops     , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12912164, GCA_012428825.1, 19GA06PC04       , USA:GA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12912169, GCA_012463145.1, 19GA06PC06       , USA:GA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12912163, GCA_012430505.1, 19GA07PC04       , USA:GA  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12913177, GCA_012463185.1, 19OR09GT03-EC    , USA:OR  , Pork Chop      , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12924386, GCA_012450205.1, 19OR09PC07-EC    , USA:OR  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12924385, GCA_012450245.1, 19OR09GB05-EC    , USA:OR  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12995277, GCA_012624865.1, 19GA08GB06       , USA:GA  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12995268, GCA_012450065.1, 19GA08GB03       , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13019794, GCA_012448905.1, 19OR02GB02-EC    , USA:OR  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13019800, GCA_012464785.1, 19OR02PC04-EC    , USA:OR  , Pork Chops     , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN13019797, GCA_012453385.1, 19OR02PC02-EC    , USA:OR  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13019814, GCA_012463165.1, 19OR01GT03-EC    , USA:OR  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN13019810, GCA_012457005.1, 19OR01PC05-EC    , USA:OR  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13019812, GCA_012449905.1, 19OR01GT12-EC    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13019818, GCA_012624405.1, 19OR01PC04-EC    , USA:OR  , Pork Chops     , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN13019838, GCA_012448845.1, 19OR02GT06-EC    , USA:OR  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN13019834, GCA_012624325.1, 19OR01GB04-EC    , USA:OR  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN13019871, GCA_012449885.1, 19OR01GT06-EC    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN13027785, GCA_012449925.1, 19OR08PC01-EC    , USA:OR  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN13047709, GCA_012624305.1, 19SD08GT05-EC    , USA:ND  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN13047770, GCA_012624065.1, 19SD08GT20-EC    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN13064117, GCA_012449685.1, 19OR10PC01-EC    , USA:OR  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN13087292, GCA_012622085.1, 19CO03GT11-EC    , USA:CO  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN13105179, GCA_012622845.1, PNUSAE038079     , USA:SC  , PORK CHOP      , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN13108287, GCA_012622865.1, 19CO07GT16-EC    , USA:CO  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN13108301, GCA_012622765.1, 19CO07GT01-EC    , USA:CO  , ground turkey  , resistant  , resistant   , resistant  , susceptible , resistant
+SAMN13108299, GCA_012622625.1, 19CO08PC01-EC    , USA:CO  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13108300, GCA_012622705.1, 19CO07TG20-EC    , USA:CO  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN13149731, GCA_012622005.1, 19IA09PC02-EC    , USA:IA  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13149869, GCA_012621945.1, 19IA09PC06-EC    , USA:IA  , pork chop      , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN13150869, GCA_012621085.1, 19IA09PC04-EC    , USA:IA  , pork chop      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN13172701, GCA_012619805.1, 19CO04PC01-EC    , USA:CO  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13173361, GCA_012619945.1, 19CO05PC03-EC    , USA:CO  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN13173358, GCA_012619785.1, 19CO05GT11-EC    , USA:CO  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN13279652, GCA_012616315.1, 19CO08GT11-EC    , USA:CO  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN13279659, GCA_012616385.1, 19CO09PC06-EC    , USA:CO  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13279648, GCA_012616075.1, 19CO08PC03-EC    , USA:CO  , pork chop      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN13279655, GCA_012615085.1, 19CO09GB10-EC    , USA:CO  , ground beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN13279669, GCA_012615025.1, 19CO08PC07-EC    , USA:CO  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13283462, GCA_012614945.1, 19NC10GT10_EC    , USA:NC  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13283522, GCA_012614985.1, 19NC09GB10_EC    , USA:NC  , ground beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13283511, GCA_012614925.1, 19NC09GT15_EC    , USA:NC  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN13315603, GCA_012614585.1, 19OR10GT13-EC    , USA:OR  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN13320524, GCA_012613785.1, 19MD10GB09-EC    , USA:MD  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN13323733, GCA_012614325.1, 19KS07GT15_EC    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN13339210, GCA_012614285.1, 19KS07GT10_EC    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN13340364, GCA_012614065.1, 19SD09PC08-EC    , USA:SD  , pork chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN13340398, GCA_012613985.1, 19SD09GB02-EC    , USA:SD  , ground beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN13354150, GCA_012613185.1, 19OR11GT03-EC    , USA:OR  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN13413557, GCA_012611545.1, 19GA10GT05       , USA:GA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN13413555, GCA_012611655.1, 19GA10GB03       , USA:GA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990709, GCA_012609865.1, CVM N19EC0677    , USA:IA  , Pork Chop      , susceptible, resistant   , susceptible, susceptible , susceptible
+SAMN12990703, GCA_012609775.1, CVM N19EC0644    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12990701, GCA_012609555.1, CVM N19EC0641    , USA:PA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12990697, GCA_012609635.1, CVM N19EC0635    , USA:SD  , ground turkey  , resistant  , resistant   , resistant  , susceptible , resistant
+SAMN12990696, GCA_012609515.1, CVM N19EC0634    , USA:SD  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990688, GCA_012006665.1, CVM N19EC0618    , USA:TX  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990682, GCA_012608695.1, CVM N19EC0612    , USA:TX  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12990681, GCA_012608675.1, CVM N19EC0611    , USA:TX  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990613, GCA_012609435.1, CVM N19EC0464    , USA:SD  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12990668, GCA_012609315.1, CVM N19EC0597    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12990657, GCA_012609195.1, CVM N19EC0558    , USA:CA  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990654, GCA_012006705.1, CVM N19EC0530    , USA:SD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990653, GCA_012609155.1, CVM N19EC0529    , USA:SD  , Pork Chop      , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12990650, GCA_012609115.1, CVM N19EC0526    , USA:SD  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990638, GCA_012006545.1, CVM N19EC0491    , USA:IA  , Pork Chop      , susceptible, susceptible , susceptible, susceptible , resistant
+SAMN12990636, GCA_012609025.1, CVM N19EC0489    , USA:IA  , Pork Chop      , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12990635, GCA_012608975.1, CVM N19EC0488    , USA:IA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990633, GCA_012006325.1, CVM N19EC0485    , USA:IA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12990629, GCA_012608895.1, CVM N19EC0481    , USA:IA  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12990628, GCA_012608875.1, CVM N19EC0480    , USA:IA  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12990622, GCA_012608495.1, CVM N19EC0473    , USA:IA  , ground turkey  , resistant  , susceptible , resistant  , resistant   , susceptible
+SAMN12990619, GCA_012605995.1, CVM N19EC0470    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990618, GCA_012606355.1, CVM N19EC0469    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12990608, GCA_012606015.1, CVM N19EC0458    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12990607, GCA_012606275.1, CVM N19EC0457    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN13474476, GCA_012006225.1, 19CA09GT13-UCD-EC, USA:CA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12990655, GCA_012607595.1, CVM N19EC0531    , USA:SD  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN13540766, GCA_012605895.1, 19KS08GT10-EC    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943579, GCA_012603755.1, CVM N19EC0184    , USA:KS  , ground turkey  , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12943451, GCA_012605965.1, CVM N19EC0015    , USA:CA  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943574, GCA_012604485.1, CVM N19EC0177    , USA:SC  , Pork Chop      , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12943572, GCA_012604575.1, CVM N19EC0173    , USA:SC  , ground turkey  , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12943571, GCA_012604545.1, CVM N19EC0172    , USA:SC  , ground turkey  , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943566, GCA_012604405.1, CVM N19EC0165    , USA:SD  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12943706, GCA_012604255.1, CVM N19EC0396    , USA:NC  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12943703, GCA_012604155.1, CVM N19EC0392    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12943699, GCA_012604095.1, CVM N19EC0386    , USA:KS  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12943463, GCA_012603995.1, CVM N19EC0031    , USA:NC  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943692, GCA_012603815.1, CVM N19EC0379    , USA:TN  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943691, GCA_012603975.1, CVM N19EC0378    , USA:TN  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943687, GCA_012603855.1, CVM N19EC0374    , USA:SC  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943536, GCA_012602735.1, CVM N19EC0133    , USA:TN  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943532, GCA_012603715.1, CVM N19EC0118    , USA:NC  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943531, GCA_012603015.1, CVM N19EC0117    , USA:NC  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943446, GCA_012602875.1, CVM N19EC0010    , USA:IA  , Pork Chop      , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12943526, GCA_012603175.1, CVM N19EC0112    , USA:NC  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12943517, GCA_012603555.1, CVM N19EC0103    , USA:MD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943512, GCA_012603095.1, CVM N19EC0098    , USA:CA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12943511, GCA_012603435.1, CVM N19EC0097    , USA:CA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12943510, GCA_012602975.1, CVM N19EC0096    , USA:CA  , ground turkey  , resistant  , susceptible , resistant  , resistant   , resistant
+SAMN12943509, GCA_012603635.1, CVM N19EC0095    , USA:CA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12943508, GCA_012602855.1, CVM N19EC0094    , USA:CA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12943505, GCA_012602135.1, CVM N19EC0091    , USA:GA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943503, GCA_012602775.1, CVM N19EC0088    , USA:GA  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943498, GCA_012602815.1, CVM N19EC0083    , USA:GA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12943497, GCA_012602615.1, CVM N19EC0082    , USA:GA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12943443, GCA_012602575.1, CVM N19EC0007    , USA:IA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943496, GCA_012602675.1, CVM N19EC0081    , USA:GA  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943493, GCA_012602515.1, CVM N19EC0078    , USA:TX  , Pork Chop      , susceptible, resistant   , susceptible, susceptible , susceptible
+SAMN12943492, GCA_012602555.1, CVM N19EC0077    , USA:TX  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943489, GCA_012602655.1, CVM N19EC0074    , USA:TX  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943678, GCA_012602435.1, CVM N19EC0353    , USA:TX  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12943672, GCA_012602215.1, CVM N19EC0347    , USA:CA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12943669, GCA_012602315.1, CVM N19EC0344    , USA:CA  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12943668, GCA_012602035.1, CVM N19EC0343    , USA:CA  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12943659, GCA_012600205.1, CVM N19EC0332    , USA:MD  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12943658, GCA_012600855.1, CVM N19EC0331    , USA:MD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943459, GCA_012601095.1, CVM N19EC0025    , USA:CA  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943657, GCA_012601915.1, CVM N19EC0330    , USA:MD  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12943656, GCA_012601875.1, CVM N19EC0329    , USA:MD  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12943655, GCA_012601775.1, CVM N19EC0328    , USA:MD  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943654, GCA_012601895.1, CVM N19EC0327    , USA:MD  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943653, GCA_012601935.1, CVM N19EC0326    , USA:MD  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943440, GCA_012601855.1, CVM N19EC0004    , USA:IA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12943736, GCA_012601815.1, CVM N19EC0433    , USA:TN  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943729, GCA_012601675.1, CVM N19EC0425    , USA:TN  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943466, GCA_012601635.1, CVM N19EC0040    , USA:TN  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943719, GCA_012600305.1, CVM N19EC0414    , USA:GA  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943714, GCA_012600325.1, CVM N19EC0407    , USA:NC  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943712, GCA_012600975.1, CVM N19EC0405    , USA:NC  , Pork Chop      , susceptible, resistant   , susceptible, susceptible , susceptible
+SAMN12943458, GCA_012601135.1, CVM N19EC0024    , USA:CA  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943645, GCA_012601255.1, CVM N19EC0307    , USA:TX  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12943639, GCA_012600645.1, CVM N19EC0300    , USA:TX  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12943638, GCA_012601075.1, CVM N19EC0299    , USA:TX  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN12943636, GCA_012600795.1, CVM N19EC0297    , USA:TX  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN12943633, GCA_012601015.1, CVM N19EC0291    , USA:PA  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12943632, GCA_012600665.1, CVM N19EC0290    , USA:SD  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943631, GCA_012600565.1, CVM N19EC0289    , USA:SD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943630, GCA_012601035.1, CVM N19EC0286    , USA:SD  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12943628, GCA_012600605.1, CVM N19EC0284    , USA:SD  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12943624, GCA_012600425.1, CVM N19EC0280    , USA:IA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943623, GCA_012600545.1, CVM N19EC0278    , USA:IA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943620, GCA_012600445.1, CVM N19EC0275    , USA:IA  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12943455, GCA_012600955.1, CVM N19EC0019    , USA:CA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12943614, GCA_012599055.1, CVM N19EC0269    , USA:IA  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943613, GCA_012598845.1, CVM N19EC0268    , USA:IA  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12943612, GCA_012599105.1, CVM N19EC0267    , USA:IA  , Ground Beef    , susceptible, resistant   , susceptible, susceptible , susceptible
+SAMN12943606, GCA_012599725.1, CVM N19EC0260    , USA:IA  , Chicken Breasts, resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12943604, GCA_012597925.1, CVM N19EC0258    , USA:CA  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12943601, GCA_012597885.1, CVM N19EC0254    , USA:CA  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12943599, GCA_012598515.1, CVM N19EC0252    , USA:GA  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12943596, GCA_012598465.1, CVM N19EC0248    , USA:GA  , ground turkey  , resistant  , susceptible , resistant  , resistant   , resistant
+SAMN12943595, GCA_012598445.1, CVM N19EC0247    , USA:GA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12943484, GCA_012598365.1, CVM N19EC0069    , USA:SD  , Pork Chop      , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943481, GCA_012598285.1, CVM N19EC0066    , USA:SD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943479, GCA_012619725.1, CVM N19EC0064    , USA:SD  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943477, GCA_012598105.1, CVM N19EC0062    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12943476, GCA_012598125.1, CVM N19EC0061    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12943471, GCA_012598265.1, CVM N19EC0045    , USA:TN  , Pork Chop      , susceptible, susceptible , resistant  , resistant   , susceptible
+SAMN12943743, GCA_012599835.1, CVM N19EC0449    , USA:TX  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12943742, GCA_012599895.1, CVM N19EC0448    , USA:TX  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12943740, GCA_012600035.1, CVM N19EC0446    , USA:TX  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12943449, GCA_012599515.1, CVM N19EC0013    , USA:IA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943552, GCA_012599375.1, CVM N19EC0150    , USA:TX  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN12943550, GCA_012599165.1, CVM N19EC0148    , USA:TX  , Chicken Breasts, susceptible, resistant   , resistant  , susceptible , resistant
+SAMN12943548, GCA_012600005.1, CVM N19EC0146    , USA:SC  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943448, GCA_012597965.1, CVM N19EC0012    , USA:IA  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943547, GCA_012597865.1, CVM N19EC0145    , USA:SC  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943544, GCA_012598905.1, CVM N19EC0142    , USA:SC  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN12943543, GCA_012598925.1, CVM N19EC0141    , USA:SC  , ground turkey  , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN12943541, GCA_012598865.1, CVM N19EC0139    , USA:SC  , ground turkey  , resistant  , susceptible , resistant  , resistant   , resistant
+SAMN12943540, GCA_012598825.1, CVM N19EC0137    , USA:SC  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943539, GCA_012598745.1, CVM N19EC0136    , USA:SC  , Chicken Breasts, susceptible, resistant   , resistant  , resistant   , resistant
+SAMN12943447, GCA_012598805.1, CVM N19EC0011    , USA:IA  , Pork Chop      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN12943438, GCA_012598765.1, CVM N19EC0002    , USA:IA  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , resistant
+SAMN12943585, GCA_012597315.1, CVM N19EC0231    , USA:NC  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN12943584, GCA_012597335.1, CVM N19EC0230    , USA:NC  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943582, GCA_012597275.1, CVM N19EC0191    , USA:KS  , ground turkey  , susceptible, susceptible , resistant  , resistant   , susceptible
+SAMN13676473, GCA_012595425.1, 19OR11GT12-EC    , USA:OR  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN13682812, GCA_012595225.1, 19IA11GT20-EC    , USA:IA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13683694, GCA_012619465.1, 19GA11PC08-EC    , USA:GA  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN13683693, GCA_012619445.1, 19GA11GT20-EC    , USA:GA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13703504, GCA_012663255.1, 19SD11GB04-EC    , USA:SD  , ground beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13714357, GCA_012594485.1, 19OR12GB04-EC    , USA:OR  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13714355, GCA_012592985.1, 19OR12PC01-EC    , USA:OR  , Pork Chop      , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN13714348, GCA_012735115.1, 19OR12GT03-EC    , USA:OR  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN13721831, GCA_012592905.1, 19IA11PC10-EC    , USA:IA  , pork chop      , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN13721845, GCA_012594355.1, 19SD11PC02-EC    , USA:SD  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13747071, GCA_012592805.1, 19KS09GT05-EC    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN13836680, GCA_012594065.1, 19MD11GB05-EC    , USA:MD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13842340, GCA_012623645.1, 19MD12PC04-EC    , USA:MD  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN13852170, GCA_012624145.1, PNUSAE045468     , USA:SC  , PORK CHOP      , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN13855149, GCA_012623905.1, 19OR12CB18-EC    , USA:OR  , Chicken Breasts, resistant  , resistant   , resistant  , resistant   , resistant
+SAMN13920697, GCA_012591985.1, 19IA11GT05-EC    , USA:IA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN13996906, GCA_012684665.1, 19SD12PC10-EC    , USA:ND  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13996938, GCA_012677785.1, 19SD12PC06-EC    , USA:ND  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13996947, GCA_012684225.1, 19SD12PC04-EC    , USA:ND  , pork chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13996908, GCA_012684125.1, 19SD12PC08-EC    , USA:ND  , pork chop      , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN14125627, GCA_012700885.1, 19NC12GT10_EC    , USA:NC  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN14305397, GCA_012889915.1, 19SC07PC10-EC    , USA:SC  , PORK CHOP      , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN15047484, GCA_020285205.1, 19SD10PC10-EC    , USA:ND  , pork chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN15053762, GCA_013792205.1, 19SC04PC02-EC    , USA:SC  , Pork chop      , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN15394807, GCA_013648095.1, 19CO11GT16-EC    , USA:CO  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN16245104, GCA_014737935.1, CVM N19EC0176    , USA:SC  , Pork Chop      , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245202, GCA_020469345.1, CVM N19EC1012    , USA:TX  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245199, GCA_021505415.1, CVM N19EC1009    , USA:TX  , ground turkey  , susceptible, susceptible , susceptible, susceptible , resistant
+SAMN16245188, GCA_014748085.1, CVM N19EC0985    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN16245178, GCA_014736275.1, CVM N19EC0896    , USA:TX  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN16245175, GCA_014747445.1, CVM N19EC0860    , USA:SC  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN16245174, GCA_014747085.1, CVM N19EC0856    , USA:SC  , ground turkey  , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN16245173, GCA_014747325.1, CVM N19EC0845    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN16245172, GCA_014747165.1, CVM N19EC0844    , USA:CA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN16245171, GCA_014747095.1, CVM N19EC0843    , USA:CA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245164, GCA_014747585.1, CVM N19EC0810    , USA:TX  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245163, GCA_014747505.1, CVM N19EC0809    , USA:TX  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN16245162, GCA_014747385.1, CVM N19EC0807    , USA:TX  , Chicken Breasts, susceptible, susceptible , susceptible, susceptible , resistant
+SAMN16245160, GCA_018048905.1, CVM N19EC0767    , USA:GA  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245155, GCA_014747605.1, CVM N19EC0760    , USA:GA  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN16245108, GCA_014747205.1, CVM N19EC0225    , USA:CO  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN16245150, GCA_014747425.1, CVM N19EC0706    , USA:SD  , Pork Chops     , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN16245148, GCA_014747265.1, CVM N19EC0696    , USA:TX  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245146, GCA_014737855.1, CVM N19EC0694    , USA:TX  , ground turkey  , resistant  , susceptible , resistant  , resistant   , resistant
+SAMN16245145, GCA_014747365.1, CVM N19EC0693    , USA:TX  , ground turkey  , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN16245144, GCA_014746985.1, CVM N19EC0692    , USA:TX  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN16245141, GCA_014747125.1, CVM N19EC0668    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245130, GCA_014747855.1, CVM N19EC0579    , USA:MD  , Pork Chops     , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN16245129, GCA_018048825.1, CVM N19EC0578    , USA:MD  , Pork Chops     , resistant  , susceptible , susceptible, resistant   , resistant
+SAMN16245126, GCA_014746595.1, CVM N19EC0575    , USA:MD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245125, GCA_014747945.1, CVM N19EC0574    , USA:MD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245312, GCA_014737875.1, CVM N19EC1401    , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245310, GCA_014737815.1, CVM N19EC1391    , USA:GA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN16245307, GCA_014746845.1, CVM N19EC1371    , USA:GA  , Pork Chops     , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN16245305, GCA_014746865.1, CVM N19EC1345    , USA:KS  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN16245302, GCA_018048805.1, CVM N19EC1342    , USA:KS  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245300, GCA_018048765.1, CVM N19EC1340    , USA:KS  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN16245297, GCA_014737775.1, CVM N19EC1337    , USA:KS  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245122, GCA_014746665.1, CVM N19EC0555    , USA:CO  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245289, GCA_014746375.1, CVM N19EC1329    , USA:TX  , Chicken Breasts, resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN16245283, GCA_014737715.1, CVM N19EC1286    , USA:MD  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN16245282, GCA_014746335.1, CVM N19EC1285    , USA:MD  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245274, GCA_014746295.1, CVM N19EC1250    , USA:PA  , Chicken Breasts, susceptible, susceptible , susceptible, susceptible , resistant
+SAMN16245120, GCA_014746135.1, CVM N19EC0553    , USA:CO  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245272, GCA_014746215.1, CVM N19EC1230    , USA:CO  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN16245264, GCA_020469325.1, CVM N19EC1177    , USA:TN  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245119, GCA_014746115.1, CVM N19EC0552    , USA:CO  , Ground Beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245262, GCA_020447685.1, CVM N19EC1169    , USA:CA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245261, GCA_020447645.1, CVM N19EC1168    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245260, GCA_020469305.1, CVM N19EC1167    , USA:CA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245118, GCA_014746185.1, CVM N19EC0551    , USA:CO  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN16245241, GCA_020468985.1, CVM N19EC1113    , USA:TN  , Pork Chops     , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN16245240, GCA_020469065.1, CVM N19EC1112    , USA:TN  , Ground Beef    , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN16245234, GCA_014746035.1, CVM N19EC1104    , USA:TN  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN16245116, GCA_014745995.1, CVM N19EC0549    , USA:CO  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245232, GCA_014745975.1, CVM N19EC1102    , USA:TN  , Chicken Breasts, resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN16245231, GCA_014746455.1, CVM N19EC1101    , USA:PA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN16245227, GCA_014746435.1, CVM N19EC1097    , USA:PA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN16245225, GCA_014745895.1, CVM N19EC1095    , USA:PA  , Chicken Breasts, susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245115, GCA_014745775.1, CVM N19EC0548    , USA:CO  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN16245222, GCA_014737675.1, CVM N19EC1092    , USA:KS  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245220, GCA_014746405.1, CVM N19EC1087    , USA:PA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN16245114, GCA_014745815.1, CVM N19EC0547    , USA:CO  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16245212, GCA_014745855.1, CVM N19EC1052    , USA:CA  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN16245211, GCA_014745695.1, CVM N19EC1051    , USA:CA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN16245208, GCA_014745595.1, CVM N19EC1048    , USA:CA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , susceptible
+SAMN16245205, GCA_020447475.1, CVM N19EC1045    , USA:CA  , Chicken Breasts, susceptible, resistant   , resistant  , susceptible , resistant
+SAMN16245218, GCA_014745375.1, CVM N19EC1085    , USA:PA  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN13064115, GCA_012449605.2, 19OR10GB02-EC    , USA:OR  , Ground Beef    , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN12859068, GCA_012429045.2, 19OR08GT06-EC    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN12859066, GCA_012451505.2, 19OR08CB12-EC    , USA:OR  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12255969, GCA_012304065.2, 19MD06GT11-EC    , USA:MD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN11960653, GCA_012292845.2, 19MD04GT16-EC    , USA:MD  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12091261, GCA_012288875.2, 19OR05GT06-EC    , USA:OR  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN12091255, GCA_012289245.2, 19OR05PC04-EC    , USA:OR  , Pork chops     , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN11982670, GCA_012292285.2, 19OR04GB01-EC    , USA:OR  , Ground beef    , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN12091253, GCA_012289065.2, 19OR04PC05-EC    , USA:OR  , Pork chops     , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN12091251, GCA_012289165.2, 19OR04GT09-EC    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN12943728, GCA_012601595.2, CVM N19EC0424    , USA:TN  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16484147, GCA_014943085.1, CVM N19EC1273    , USA:NC  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN16484111, GCA_014943115.1, CVM N19EC0213    , USA:CO  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16484144, GCA_014942965.1, CVM N19EC1263    , USA:TN  , ground turkey  , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN16484141, GCA_014942945.1, CVM N19EC1236    , USA:CO  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16484140, GCA_014942985.1, CVM N19EC1219    , USA:CA  , ground turkey  , resistant  , susceptible , susceptible, susceptible , susceptible
+SAMN16484138, GCA_014942845.1, CVM N19EC1217    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN16484110, GCA_014942805.1, CVM N19EC0138    , USA:SC  , Chicken Breasts, resistant  , resistant   , resistant  , susceptible , resistant
+SAMN16484135, GCA_014942765.1, CVM N19EC1214    , USA:CA  , Chicken Breasts, susceptible, susceptible , susceptible, resistant   , resistant
+SAMN16484132, GCA_014942705.1, CVM N19EC1180    , USA:SC  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN16484129, GCA_014942685.1, CVM N19EC1105    , USA:TN  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN16484127, GCA_014942645.1, CVM N19EC1003    , USA:TN  , Pork Chops     , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN16484126, GCA_018041305.1, CVM N19EC0885    , USA:TN  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN16484124, GCA_014942605.1, CVM N19EC0840    , USA:CA  , Chicken Breasts, susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN16484121, GCA_014942005.1, CVM N19EC0525    , USA:SD  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN16484112, GCA_014942065.1, CVM N19EC0255    , USA:CA  , ground turkey  , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN16484154, GCA_014937365.1, CVM N19EC0640    , USA:SD  , Pork Chops     , susceptible, resistant   , susceptible, susceptible , susceptible
+SAMN16484153, GCA_014937245.1, CVM N19EC0058    , USA:CO  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN16484118, GCA_014942525.1, CVM N19EC0337    , USA:TN  , ground turkey  , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN12990662, GCA_012006465.2, CVM N19EC0563    , USA:CA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN13747352, GCA_012594225.2, 19OR12GT09-EC    , USA:OR  , ground turkey  , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN13996994, GCA_012664045.2, 19SD12GT10-EC    , USA:ND  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN22785518, GCA_020690505.1, CVM N19EC0867    , USA:PA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN22785519, GCA_020690525.1, CVM N19EC0868    , USA:PA  , ground turkey  , susceptible, susceptible , susceptible, resistant   , resistant
+SAMN22785520, GCA_020690585.1, CVM N19EC0869    , USA:PA  , ground turkey  , resistant  , resistant   , resistant  , resistant   , susceptible
+SAMN22785522, GCA_020690485.1, CVM N19EC0888    , USA:PA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN22785524, GCA_020690425.1, CVM N19EC0890    , USA:PA  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN22785527, GCA_020690385.1, CVM N19EC1116    , USA:TN  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN22785528, GCA_020690345.1, CVM N19EC1266    , USA:TN  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , susceptible
+SAMN22785484, GCA_020690325.1, CVM N19EC0183    , USA:KS  , ground turkey  , resistant  , resistant   , susceptible, resistant   , resistant
+SAMN22785487, GCA_020690225.1, CVM N19EC0190    , USA:KS  , ground turkey  , resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN22785517, GCA_020690245.1, CVM N19EC0866    , USA:PA  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN22785482, GCA_020690185.1, CVM N19EC0175    , USA:SC  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN22785515, GCA_020690145.1, CVM N19EC0864    , USA:PA  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , resistant
+SAMN22785513, GCA_020690125.1, CVM N19EC0816    , USA:TN  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN22785512, GCA_020690085.1, CVM N19EC0815    , USA:TN  , Pork Chops     , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN22785509, GCA_020690025.1, CVM N19EC0785    , USA:PA  , Chicken Breasts, resistant  , susceptible , susceptible, resistant   , susceptible
+SAMN22785507, GCA_020689985.1, CVM N19EC0715    , USA:TN  , Ground Beef    , resistant  , resistant   , resistant  , resistant   , resistant
+SAMN22785481, GCA_020690005.1, CVM N19EC0170    , USA:SC  , Chicken Breasts, susceptible, resistant   , susceptible, susceptible , susceptible
+SAMN22785506, GCA_020689785.1, CVM N19EC0714    , USA:TN  , ground turkey  , susceptible, resistant   , resistant  , resistant   , resistant
+SAMN22785504, GCA_020689825.1, CVM N19EC0709    , USA:TN  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN22785502, GCA_020689945.1, CVM N19EC0674    , USA:IA  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN22785500, GCA_020689925.1, CVM N19EC0671    , USA:IA  , ground turkey  , susceptible, resistant   , resistant  , susceptible , resistant
+SAMN22785494, GCA_020689705.1, CVM N19EC0388    , USA:KS  , ground turkey  , susceptible, resistant   , susceptible, resistant   , resistant
+SAMN22785490, GCA_020689625.1, CVM N19EC0287    , USA:SD  , Ground Beef    , susceptible, susceptible , susceptible, resistant   , susceptible
+SAMN22785489, GCA_020689585.1, CVM N19EC0279    , USA:IA  , Pork Chop      , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN22785488, GCA_020689565.1, CVM N19EC0251    , USA:GA  , Pork Chop      , susceptible, susceptible , susceptible, susceptible , susceptible
+SAMN25037004, GCA_021495845.1, CVM N19EC0215    , USA:CO  , Pork Chops     , susceptible, resistant   , susceptible, resistant   , susceptible
+SAMN25037010, GCA_021495865.1, CVM N19EC1259    , USA:IA  , Pork Chops     , resistant  , resistant   , susceptible, resistant   , susceptible
